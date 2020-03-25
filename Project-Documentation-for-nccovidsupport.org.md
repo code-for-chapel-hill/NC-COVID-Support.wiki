@@ -1,0 +1,6 @@
+Project Documentation for nccovidsupport.org
+
+Who we are.....
+
+Goals & scope of the project.....
+
